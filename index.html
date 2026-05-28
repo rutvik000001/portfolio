@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rutvik Panchave</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="icon" type="image/png" href="img/Rutvik Panchave.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scrollbar-width: none;
+        }
+
+        html::-webkit-scrollbar {
+            display: none;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .intro-line {
+            opacity: 0;
+            transform: translateY(24px) scale(0.98);
+            animation: introUp 0.9s ease forwards;
+        }
+
+        .intro-delay-1 {
+            animation-delay: 0.8s;
+        }
+
+        .intro-delay-2 {
+            animation-delay: 1.6s;
+        }
+
+        @keyframes introUp {
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .intro-fade-out {
+            animation: fadeOut 0.6s ease forwards;
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                visibility: hidden;
+            }
+        }
+    </style>
+
+</head>
+
+<body class="bg-black" style="font-family: 'DM Sans', sans-serif;">
+
+    <!-- Load Animation-->
+    <div id="introScreen" class="fixed inset-0 z-[9999] bg-black flex items-center justify-center">
+        <div class="text-center px-4">
+            <h1 class="intro-line text-4xl sm:text-5xl md:text-7xl font-bold text-white">
+                Hi, I’m <span class="text-purple-500">Rutvik</span> 👋
+            </h1>
+
+            <h2 class="intro-line intro-delay-1 mt-4 text-xl sm:text-2xl md:text-4xl font-semibold text-purple-500">
+                <span class="text-white">Aspiring Full Stack Developer </span>(MERN)
+            </h2>
+
+            <p class="intro-line intro-delay-2 mt-4 text-base sm:text-lg md:text-2xl text-gray-300">
+                Welcome to My Portfolio :)
+            </p>
+        </div>
+    </div>
+
+    <!--Navigation bar-->
+    <nav
+        class="sticky top-0.5 z-50 mt-0.5 flex flex-col gap-4 rounded-3xl border border-purple-500/50 bg-black/80 backdrop-blur-md p-4 sm:p-5 md:flex-row md:items-center md:justify-between mr-0.5 ml-0.5">
+
+        <h1 class="text-2xl sm:text-3xl font-bold text-center md:text-left">
+            <span class="text-white">Rutvik</span>
+            <span class="text-purple-500">Panchave</span>
+            <span class="text-white">.</span>
+        </h1>
+
+        <!--UL & LI of -> Home,About,Education,Skills,Projects,Experince,Certification,Contact-->
+        <ul class="flex flex-wrap justify-center gap-4 sm:gap-6 md:gap-10 text-white text-sm sm:text-base">
+            <li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#home" data-nav="home"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">Home</a>
+            </li>
+            <li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#about" data-nav="about"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">About</a>
+            </li>
+            <li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#education" data-nav="education"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">Education</a>
+            </li>
+            <li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#skills" data-nav="skills"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">
+                    Skills</a>
+            </li>
+            <!--<li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#project" data-nav="project"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">Project</a>
+            </li> -->
+            <li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#experience" data-nav="experience"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">Experience</a>
+            </li>
+            <li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#certifications" data-nav="certifications"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">Certifications</a>
+            </li>
+            <li
+                class="hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:text-purple-500 hover:font-bold transition-all duration-300">
+                <a href="#contact" data-nav="contact"
+                    class="nav-link hover:cursor-pointer hover:underline hover:underline-offset-8 hover:decoration-purple-500 hover:font-bold transition-all duration-300">Contact</a>
+            </li>
+        </ul>
+
+        <div class="flex justify-center md:justify-end">
+            <a href="./pdfs/Resume.pdf" target="_blank"><button
+                    class="rounded-3xl bg-purple-500 px-4 py-2 text-sm sm:text-base text-white sm:w-auto">
+                    Download Resume
+                </button></a>
+        </div>
+    </nav>
+
+    <!--Home Section-->
+    <section class="home" id="home">
+        <div class="px-3 sm:px-4">
+
+        </div>
+        <div class="main flex flex-col md:flex-row items-center justify-between px-8 sm-px-20">
+            <div class="left ml-8 sm:ml-20 lg:ml-[150px]">
+                <h1 class=" mt-20 text-4xl sm:text-5xl font-bold lg:text-6xl ">
+                    <span class="text-white">Hi, I'm</span>
+                    <span class="text-purple-500">Rutvik</span>
+                </h1>
+                <p class="text-xl sm:text-2xl">
+                    <span class="text-white">Aspiring Full Stack Developer</span>
+                    <span class="text-purple-500 font-bold">(MERN)</span>
+                </p>
+
+                <p class="text-white mr-4 mt-7 sm:max-w-96">
+                    Passionate about building scalable web application and solve real world problems. I love turning
+                    idea
+                    into functional and user-friendly solutions.
+                </p>
+                <div class="button mt-7">
+                    <a href="./pdfs/resume.pdf" target="_blank"><button
+                            class="text-white rounded-3xl bg-purple-500 px-4 py-2 text-sm sm:text-base text-white sm:w-auto mr-4 hover:bg-white hover:text-purple-500">Download
+                            Resume</button></a>
+                    <!--<button
+                        class="text-white border-2 border-purple-500 px-4 text-sm sm:text-base sm:w-auto rounded-3xl py-2 mt-3">View
+                        Projects</button> -->
+                </div>
+                <div class="connect ">
+                    <p class="text-white mt-8">Connect With Me</p>
+                    <div class="icons  flex mt-3 gap-4">
+                        <a href="https://github.com/rutvik000001" target="_blank"><i
+                                class=" transition-all duration-300 fab fa-github text-white text-2xl sm:text-3xl border-2 border-white/20 hover:border-white/35 p-1 pr-2 pl-2 rounded-xl hover:text-purple-400"></i></a>
+                        <a href="https://www.linkedin.com/in/rutvik-panchave" target="_blank"><i
+                                class="transition-all duration-300 fab fa-linkedin text-white text-2xl sm:text-3xl border-2 border-white/20 hover:border-white/35 p-1 pr-2 pl-2 rounded-xl hover:text-purple-400"></i></a>
+                        <a href="mailto:rutvikpanchave2004@gmail.com"><i
+                                class="transition-all duration-300 fas fa-envelope text-white text-2xl sm:text-3xl border-2 border-white/20 hover:border-white/35 rounded-xl p-1 pr-2 pl-2 hover:text-purple-400"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <img src="img/Rutvik Panchave.png" alt="img"
+                    class="rounded-full mt-8 w-80 h-80 sm:w-96 sm:h-96 object-cover border-4 border-purple-500 items-center lg:mt-[150px] lg:mr-20 lg:mr-40 lg:w-[400px] lg:h-[400px]">
+            </div>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <div class="main flex flex-col md:flex-row items-center justify-between px-4 sm:px-8 lg:px-20">
+        <section id="about" class="about px-4 sm:px-6 lg:px-10">
+            <div class="main w-full">
+                <h1 class="font-bold text-6xl text-center sm:mb-5 mt-[130px] ">
+                    <span class="text-white">About</span>
+                    <span class="text-purple-500">Me.</span>
+                </h1>
+                <div class="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16">
+
+                    <div class="left w-full lg:w-1/2">
+                        <p
+                            class="text-white text-lg sm:text-xl max-w-full sm:max-w-[600px] mt-10 sm:mt-15 ml-0 lg:ml-[150px] sm:mb-20">
+                            I'm
+                            <span class="text-purple-500">Rutvik Panchave</span>, a Computer Science graduate and
+                            Aspiring
+                            <span class="text-purple-500">Full Stack Developer (MERN).</span> <br><br> I'm
+                            Passionate
+                            about
+                            web Development and enjoy building real-world application that solve everyday problems.
+                            I
+                            have
+                            experience working with technologies <span class="text-purple-500">HTML, CSS,
+                                JavaScript</span>
+                            and I'm currently improving my skills in <span class="text-purple-500">MongoDB, Express,
+                                React,
+                                Node</span> development. <br><br>I enjoy solving problem and continuously learning
+                            new
+                            technologies. I believe in writing <span> clean, efficient code </span> and creating
+                            <span>user-friendly</span> applications. <br><br> My goal is to become a <span>skilled
+                                software
+                                developer </span> and work on impactful project that make a difference.
+                        </p>
+                    </div>
+
+                    <div class="right w-full lg:w-1/2 flex justify-center lg:justify-end sm:mt-5 mb-[50px] sm:mt-15">
+                        <div
+                            class="w-full max-w-full sm:max-w-[550px] rounded-3xl border border-purple-500/30 p-4 sm:p-5 shadow-lg shadow-purple-500/10">
+                            <h2 class="text-purple-400 text-2xl sm:text-3xl font-bold mb-5">Info</h2>
+
+                            <div class="space-y-5">
+                                <div class="flex items-start gap-3 sm:gap-4 border-b border-white/10 pb-3">
+                                    <i class="far fa-user text-purple-400 text-xl mt-1"></i>
+                                    <div class="min-w-0">
+                                        <p class="text-gray-400 text-sm">Name</p>
+                                        <p class="text-white text-base sm:text-lg break-words">Rutvik Panchave</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3 sm:gap-4 border-b border-white/10 pb-3">
+                                    <i class="fas fa-graduation-cap text-purple-400 text-xl mt-1"></i>
+                                    <div class="min-w-0">
+                                        <p class="text-gray-400 text-sm">Education</p>
+                                        <p class="text-white text-base sm:text-lg break-words">B.Sc. Computer
+                                            Science
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3 sm:gap-4 border-b border-white/10 pb-3">
+                                    <i class="far fa-calendar-alt text-purple-400 text-xl mt-1"></i>
+                                    <div class="min-w-0">
+                                        <p class="text-gray-400 text-sm">Graduation</p>
+                                        <p class="text-white text-base sm:text-lg">2026</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3 sm:gap-4 border-b border-white/10 pb-3">
+                                    <i class="fas fa-map-marker-alt text-purple-400 text-xl mt-1"></i>
+                                    <div class="min-w-0">
+                                        <p class="text-gray-400 text-sm">Location</p>
+                                        <p class="text-white text-base sm:text-lg break-words">Nashik, Maharashtra,
+                                            India</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3 sm:gap-4 border-b border-white/10 pb-3">
+                                    <i class="far fa-envelope text-purple-400 text-xl mt-1"></i>
+                                    <div class="min-w-0">
+                                        <p class="text-gray-400 text-sm">Email</p>
+                                        <p class="text-white text-base sm:text-lg break-words">
+                                            rutvikpanchave2004@gmail.com</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3 sm:gap-4">
+                                    <i class="fas fa-phone-alt text-purple-400 text-xl mt-1"></i>
+                                    <div class="min-w-0">
+                                        <p class="text-gray-400 text-sm">Phone</p>
+                                        <p class="text-white text-base sm:text-lg break-words">+91 95******61</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!--Education Section-->
+    <div>
+        <section id="education" class="w-full py-20 px-4 md:px-16 text-white">
+
+            <!-- HEADING -->
+            <div class="text-center mb-16">
+                <h1 class="text-3xl md:text-6xl font-bold mt-6">
+                    Education
+                    <span class="text-purple-400">.</span>
+                </h1>
+                <p class="text-gray-400 mt-4 text-base md:text-lg">
+                    My journey of learning, growing and building skills every day.
+                </p>
+            </div>
+
+            <!-- TIMELINE -->
+            <div class="relative max-w-6xl mx-auto">
+
+                <!-- VERTICAL LINE -->
+                <div class="absolute left-4 md:left-[25%] top-0 h-full w-[2px] bg-purple-500/40"></div>
+
+
+
+                <!-- ITEM 1 -->
+                <div class="relative flex flex-col md:grid md:grid-cols-[25%_1fr] gap-4 md:gap-8 mb-12 pl-12 md:pl-0">
+
+                    <!-- DATE -->
+                    <div class="md:text-right md:pr-10">
+                        <h3 class="text-purple-400 font-semibold text-lg md:text-xl">Jun 2026 - Present</h3>
+                        <p class="text-gray-400 mt-1 text-sm">Ongoing</p>
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        class="relative bg-[#0d0d0d] border border-purple-500/20 rounded-3xl p-5 md:p-8 shadow-[0_0_25px_rgba(203,108,230,0.15)]">
+
+                        <div class="absolute -left-[28px] md:-left-[42px] top-8 md:top-10 w-4 h-4 md:w-5 md:h-5 rounded-full 
+                    bg-white border-4 border-purple-500 shadow-[0_0_15px_rgba(203,108,230,0.8)]"></div>
+
+                        <div class="flex gap-4 md:gap-6">
+                            <div class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 
+                        flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-graduation-cap text-purple-400 text-xl md:text-2xl"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div
+                                    class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-4">
+                                    <div>
+                                        <h2 class="text-xl md:text-2xl font-semibold">MCA</h2>
+                                        <h4 class="text-purple-400 mt-1 text-base md:text-lg">K.K. Wagh College,
+                                            Nashik
+                                        </h4>
+                                    </div>
+                                </div>
+                                <p class="text-gray-400 mt-4 leading-7 md:leading-8 text-sm md:text-base">
+                                    CGPA : -/10.00 (-%) <br>
+                                    Grade : - <br>
+                                    University: Savitribai Phule Pune University (SPPU)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Item 2-->
+                <div class="relative flex flex-col md:grid md:grid-cols-[25%_1fr] gap-4 md:gap-8 mb-12 pl-12 md:pl-0">
+
+                    <!-- DATE -->
+                    <div class="md:text-right md:pr-10">
+                        <h3 class="text-purple-400 font-semibold text-lg md:text-xl">Jun 2022 - Jun 2026</h3>
+                        <p class="text-gray-400 mt-1 text-sm">3 Year</p>
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        class="relative bg-[#0d0d0d] border border-purple-500/20 rounded-3xl p-5 md:p-8 shadow-[0_0_25px_rgba(203,108,230,0.15)]">
+
+                        <div class="absolute -left-[28px] md:-left-[42px] top-8 md:top-10 w-4 h-4 md:w-5 md:h-5 rounded-full 
+                    bg-white border-4 border-purple-500 shadow-[0_0_15px_rgba(203,108,230,0.8)]"></div>
+
+                        <div class="flex gap-4 md:gap-6">
+                            <div class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 
+                        flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-graduation-cap text-purple-400 text-xl md:text-2xl"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div
+                                    class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-4">
+                                    <div>
+                                        <h2 class="text-xl md:text-2xl font-semibold">Bsc Computer Science</h2>
+                                        <h4 class="text-purple-400 mt-1 text-base md:text-lg">K.S.K.W College,
+                                            Nashik
+                                        </h4>
+                                    </div>
+                                </div>
+                                <p class="text-gray-400 mt-4 leading-7 md:leading-8 text-sm md:text-base">
+                                    CGPA : 5.90/10.00 (52.38%) <br>
+                                    Grade : B+ <br>
+                                    University: Savitribai Phule Pune University (SPPU)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ITEM 3 -->
+                <div class="relative flex flex-col md:grid md:grid-cols-[25%_1fr] gap-4 md:gap-8 mb-12 pl-12 md:pl-0">
+
+                    <!-- DATE -->
+                    <div class="md:text-right md:pr-10">
+                        <h3 class="text-purple-400 font-semibold text-lg md:text-xl">Jun 2020 - Jun 2022</h3>
+                        <p class="text-gray-400 mt-1 text-sm">2 Years</p>
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        class="relative bg-[#0d0d0d] border border-purple-500/20 rounded-3xl p-5 md:p-8 shadow-[0_0_25px_rgba(203,108,230,0.15)]">
+
+                        <div class="absolute -left-[28px] md:-left-[42px] top-8 md:top-10 w-4 h-4 md:w-5 md:h-5 rounded-full 
+                    bg-white border-4 border-purple-500 shadow-[0_0_15px_rgba(203,108,230,0.8)]"></div>
+
+                        <div class="flex gap-4 md:gap-6">
+                            <div class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 
+                        flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-graduation-cap text-purple-400 text-xl md:text-2xl"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div
+                                    class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-4">
+                                    <div>
+                                        <h2 class="text-xl md:text-2xl font-semibold">
+                                            11th & 12th Science (PCMB)</h2>
+                                        <h4 class="text-purple-400 mt-1 text-base md:text-lg">K.S.K.W College,
+                                            Nashik
+                                        </h4>
+                                    </div>
+                                </div>
+                                <p class="text-gray-400 mt-4 leading-7 md:leading-8 text-sm md:text-base">
+                                    11th Percentage : 66.83% <br>
+                                    12th Percentage : 48.67% <br>
+                                    University: Savitribai Phule Pune University (SPPU)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ITEM 4 -->
+                <div class="relative flex flex-col md:grid md:grid-cols-[25%_1fr] gap-4 md:gap-8 pl-12 md:pl-0">
+
+                    <!-- DATE -->
+                    <div class="md:text-right md:pr-10">
+                        <h3 class="text-purple-400 font-semibold text-lg md:text-xl">Jun 2019</h3>
+                        <p class="text-gray-400 mt-1 text-sm">1 Years</p>
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        class="relative bg-[#0d0d0d] border border-purple-500/20 rounded-3xl p-5 md:p-8 shadow-[0_0_25px_rgba(203,108,230,0.15)]">
+
+                        <div class="absolute -left-[28px] md:-left-[42px] top-8 md:top-10 w-4 h-4 md:w-5 md:h-5 rounded-full 
+                    bg-white border-4 border-purple-500 shadow-[0_0_15px_rgba(203,108,230,0.8)]"></div>
+
+                        <div class="flex gap-4 md:gap-6">
+                            <div class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 
+                        flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-graduation-cap text-purple-400 text-xl md:text-2xl"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div
+                                    class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-4">
+                                    <div>
+                                        <h2 class="text-xl md:text-2xl font-semibold">10th</h2>
+                                        <h4 class="text-purple-400 mt-1 text-base md:text-lg">Janta Vidyalay, Nashik
+                                        </h4>
+                                    </div>
+                                </div>
+                                <p class="text-gray-400 mt-4 leading-7 md:leading-8 text-sm md:text-base">
+                                    10th Percentage : 82.20% <br>
+                                    University: Maharashtra State Board, Pune
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-5xl md:text-6xl font-bold text-center mb-12">
+                <span class="text-white">My </span>
+                <span class="text-purple-500">Skills.</span>
+            </h1>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- Skill Card -->
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-solid fa-c text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">C language</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-python text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">Python</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-html5 text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">HTML5</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-css3-alt text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">CSS3</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-bootstrap text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">Bootstrap</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-js text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">JavaScript</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-react text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">React</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-envira text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">MongoDB</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <img src="https://cdn.simpleicons.org/express/a855f7" alt="Express.js"
+                            class="w-8 h-8 font-bold">
+                    </div>
+                    <p class="text-white text-lg font-semibold">Express.js</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="bx bxl-nodejs text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">Node.js</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-brands fa-java text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">Core Java</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="fa-solid fa-database text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">SQL</p>
+                </div>
+
+                <div
+                    class="bg-white/5 border border-purple-500/30 rounded-2xl p-6 shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition duration-300 flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center">
+                        <i class="bx bx-data text-purple-500 text-3xl"></i>
+                    </div>
+                    <p class="text-white text-lg font-semibold">Data Structure and Algorithms (Learning) </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Project Section
+    <div>
+        <section class="project" id="project">
+
+        </section>
+    </div> -->
+
+    <!--Experience Section-->
+    <div>
+        <section id="experience" class="w-full py-20 px-4 md:px-16 text-white">
+
+            <!-- HEADING -->
+            <div class="text-center mb-16">
+                <h1 class="text-3xl md:text-6xl font-bold mt-6">
+                    Experience
+                    <span class="text-purple-400">.</span>
+                </h1>
+                <p class="text-gray-400 mt-4 text-base md:text-lg">
+                    My journey of learning, growing and building skills every day.
+                </p>
+            </div>
+
+            <!-- TIMELINE -->
+            <div class="relative max-w-6xl mx-auto">
+
+                <!-- VERTICAL LINE -->
+                <div class="absolute left-4 md:left-[25%] top-0 h-full w-[2px] bg-purple-500/40"></div>
+
+                <!-- ITEM 1 -->
+                <div class="relative flex flex-col md:grid md:grid-cols-[25%_1fr] gap-4 md:gap-8 mb-12 pl-12 md:pl-0">
+
+                    <!-- DATE -->
+                    <div class="md:text-right md:pr-10 order-1 md:order-none">
+                        <h3 class="text-purple-400 font-semibold text-lg md:text-xl">No Experience</h3>
+                        <p class="text-gray-400 mt-1 text-sm">As of Now</p>
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        class="relative bg-[#0d0d0d] border border-purple-500/20 rounded-3xl p-5 md:p-8 shadow-[0_0_25px_rgba(203,108,230,0.15)]">
+
+                        <!-- DOT — mobile: left edge of card area, desktop: between columns -->
+                        <div class="absolute -left-[28px] md:-left-[42px] top-8 md:top-10 w-4 h-4 md:w-5 md:h-5 rounded-full 
+                    bg-white border-4 border-purple-500 shadow-[0_0_15px_rgba(203,108,230,0.8)]"></div>
+
+                        <div class="flex gap-4 md:gap-6">
+                            <!-- ICON -->
+                            <div class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 
+                        flex items-center justify-center shrink-0">
+                                <i class="fa-regular fa-user text-purple-400 text-xl md:text-2xl"></i>
+                            </div>
+                            <!-- CONTENT -->
+                            <div>
+                                <h2 class="text-xl md:text-2xl font-semibold">Fresher | Open to Opportunities</h2>
+                                <p class="text-gray-400 mt-3 leading-7 md:leading-8 text-sm md:text-base">
+                                    I am a fresher and currently focused on learning new technologies,
+                                    building projects and improving my problem-solving skills.
+                                    Looking forward to applying my skills in real-world opportunities.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </div>
+
+    <!--Certificate Section-->
+    <div>
+        <section id="certifications" class="">
+            <div class="text-center text-4xl sm:text-6xl font-bold">
+                <h1 class="">
+                    <span class="text-white">Certification</span>
+                    <span class="text-purple-500">.</span>
+                </h1>
+            </div>
+            <p class="text-gray-400 text-center sm:text-lg mt-3">Here are some of the certifications that validate
+                my
+                skills <br>and continuous learning journey.</p>
+
+            <div class="contanor mt-5 sm:w-[1000px] sm:ml-[250px]">
+
+                <!--Box 1-->
+                <div
+                    class="mb-4 flex gap-3 sm:gap-8 p-4 border border-purple-500/30 mr-4 ml-4 rounded-2xl bg-[#0d0d0d]">
+                    <div class="itag">
+                        <i
+                            class="border border-purple-500/50 p-3 sm:p-7 rounded-2xl fa-solid fa-code text-white text-2xl sm:text-4xl sm:mt-5 sm:ml-3"></i>
+                    </div>
+                    <div class="">
+                        <p class="text-lg text-white">Full Stack Web Development & DSA</p>
+                        <p class="text-purple-400 text-base">Apna College</p>
+                        <p class="text-gray-400 text-sm">Learning MERN Stack Development & Data struture and
+                            algorithms
+                            to build scalable and efficient solutions.</p>
+                        <div class="flex gap-2 text-sm mt-2">
+                            <i class="fa-solid fa-calendar text-purple-400 mt-1"></i>
+                            <p class="text-white">Jun 2026 - Present</p>
+                        </div>
+                        <!--<a href="" target="_blank"
+                            class="text-purple-400 text-base mt-2 border border-purple-500/30 p-2 rounded-2xl inline-flex gap-2 hover:text-white transition-all duration-300">
+                            <i class="fa-solid fa-eye mt-1"></i>View Certificate (Not Available)</a> -->
+                    </div>
+                </div>
+
+
+                <!--Box 2-->
+                <div
+                    class="mb-4 flex gap-3 sm:gap-10 p-4 border border-purple-500/30 mr-4 ml-4 rounded-2xl bg-[#0d0d0d]">
+                    <div class="itag">
+                        <i
+                            class="border border-purple-500/50 p-3 sm:p-9 rounded-2xl fa-brands fa-java text-white text-2xl sm:text-4xl sm:mt-5 sm:ml-3"></i>
+
+                    </div>
+                    <div class="">
+                        <p class="text-lg text-white">Full Stack Java Development</p>
+                        <p class="text-purple-400 text-base">Profound Edutech, Nashik</p>
+                        <p class="text-gray-400 text-sm">Complete training in core java, spring boot, Hibernate and
+                            Database and end to end applications.</p>
+                        <div class="flex gap-2 text-sm mt-2">
+                            <i class="fa-solid fa-calendar text-purple-400 mt-1"></i>
+                            <p class="text-white">Apr 2025 - Present</p>
+                        </div>
+                        <!--<a href="" target="_blank"
+                            class="text-purple-400 text-base mt-2 border border-purple-500/30 p-2 rounded-2xl inline-flex gap-2 hover:text-white transition-all duration-300">
+                            <i class="fa-solid fa-eye mt-1"></i>View Certificate (Not Available)</a> -->
+                    </div>
+                </div>
+
+                <!--Box 3-->
+                <div
+                    class="mb-4 flex gap-3 sm:gap-[50px] p-4 border border-purple-500/30 mr-4 ml-4 rounded-2xl bg-[#0d0d0d]">
+                    <div class="itag">
+                        <i
+                            class="border border-purple-500/50 p-3 sm:p-8 rounded-2xl fa-solid fa-code text-white text-2xl sm:text-4xl sm:mt-5 sm:ml-3"></i>
+
+                    </div>
+                    <div class="">
+                        <p class="text-lg text-white">Professional Full Stack Web Development</p>
+                        <p class="text-purple-400 text-base">nasscom</p>
+                        <p class="text-gray-400 text-sm">Completed professional training in Full Stack Web Development,
+                            gaining hands-on experience in building responsive and dynamic web applications using modern
+                            frontend and backend technologies.
+                        </p>
+                        <div class="flex gap-2 text-sm mt-2">
+                            <i class="fa-solid fa-calendar text-purple-400 mt-1"></i>
+                            <p class="text-white">Mar 2025</p>
+                        </div>
+                        <a href="./pdfs/Professional_Web_Development.pdf" target="_blank"
+                            class="text-white text-base mt-2 border border-purple-500/30 p-2 rounded-2xl inline-flex gap-2 hover:text-white transition-all duration-300">
+                            <i class="fa-solid fa-eye mt-1"></i>View Certificate</a>
+                    </div>
+                </div>
+
+                <!--Box 4-->
+                <div
+                    class="mb-4 flex gap-3 sm:gap-[50px] p-4 border border-purple-500/30 mr-4 ml-4 rounded-2xl bg-[#0d0d0d]">
+                    <div class="itag">
+                        <i
+                            class="border border-purple-500/50 p-3 sm:p-8 rounded-2xl fa-solid fa-c text-white text-2xl sm:text-4xl sm:mt-5 sm:ml-3"></i>
+
+                    </div>
+                    <div class="">
+                        <p class="text-lg text-white">C language</p>
+                        <p class="text-purple-400 text-base">Shweta Computers, Nashik</p>
+                        <p class="text-gray-400 text-sm">Complete Certification in C Programming and gain knowledge
+                            of
+                            programming fundamentals, Logical Building, Functions, arrays, and problem solving
+                            concepts.
+                        </p>
+                        <div class="flex gap-2 text-sm mt-2">
+                            <i class="fa-solid fa-calendar text-purple-400 mt-1"></i>
+                            <p class="text-white">Oct 2022 - Dec 2022</p>
+                        </div>
+                        <a href="./pdfs/C_language.pdf" target="_blank"
+                            class="text-white text-base mt-2 border border-purple-500/30 p-2 rounded-2xl inline-flex gap-2 hover:text-white transition-all duration-300">
+                            <i class="fa-solid fa-eye mt-1"></i>View Certificate</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-8 lg:px-16">
+        <div class="text-4xl sm:text-6xl font-bold text-center">
+            <span class="text-white">Contact</span>
+            <span class="text-purple-500">Me.</span>
+        </div>
+
+        <div class="text-center mt-4">
+            <p class="text-gray-400 text-sm sm:text-lg max-w-2xl mx-auto">
+                I'm always open to discussing new opportunities, exciting projects or just having a friendly chat.
+                <br />
+                Feel free to <span class="text-purple-400">Reach Out!</span>
+            </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 xl:grid-cols-[380px_1fr] gap-10 items-start max-w-7xl mx-auto">
+
+            <!-- LEFT SIDE -->
+            <div class="w-full">
+                <div class="font-bold text-purple-500 flex items-center gap-2 mb-6">
+                    <i class="fa-solid fa-people-group text-purple-400"></i>
+                    <h1 class="text-xl">Let's Connect.</h1>
+                </div>
+
+                <div class="space-y-5">
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-11 h-11 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
+                            <i class="fa-regular fa-envelope text-purple-400 text-lg md:text-2xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-semibold">Email</h2>
+                            <p class="text-gray-400 break-words">rutvikpanchave2004@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-11 h-11 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-phone text-purple-400 text-lg md:text-2xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-semibold">Phone</h2>
+                            <p class="text-gray-400">95******61</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-11 h-11 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-location-dot text-purple-400 text-lg md:text-2xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-semibold">Location</h2>
+                            <p class="text-gray-400">Nashik, Maharashtra, India</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-11 h-11 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
+                            <i class="fa-brands fa-linkedin text-purple-400 text-lg md:text-2xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-semibold">LinkedIn</h2>
+                            <p class="text-gray-400 break-words">linkedin.com/in/rutvik-panchave</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-start">
+                        <div
+                            class="w-11 h-11 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
+                            <i class="fa-brands fa-github text-purple-400 text-lg md:text-2xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-semibold">GitHub</h2>
+                            <p class="text-gray-400 break-words">github.com/rutvik000001</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="w-full">
+                <div class="border border-purple-500/30 p-6 sm:p-8 rounded-2xl bg-black/40">
+                    <div class="flex gap-4 items-start mb-6">
+                        <div
+                            class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-paper-plane text-purple-400 text-xl md:text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white text-xl sm:text-2xl font-semibold">Send Me a Message</h3>
+                            <p class="text-gray-500 text-sm sm:text-base mt-1">
+                                Fill out the form below and I'll get back to you as soon as possible.
+                            </p>
+                        </div>
+                    </div>
+
+                    <form class="space-y-5">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div class="relative">
+                                <i
+                                    class="fa-regular fa-user absolute left-5 top-1/2 -translate-y-1/2 text-purple-400 text-lg"></i>
+                                <input type="text" name="name" placeholder="Your Name"
+                                    class="w-full bg-transparent border border-purple-500/30 rounded-2xl py-4 pl-14 pr-4 text-white outline-none focus:border-purple-400" />
+                            </div>
+
+                            <div class="relative">
+                                <i
+                                    class="fa-regular fa-envelope absolute left-5 top-1/2 -translate-y-1/2 text-purple-400 text-lg"></i>
+                                <input type="email" name="email" placeholder="Your Email"
+                                    class="w-full bg-transparent border border-purple-500/30 rounded-2xl py-4 pl-14 pr-4 text-white outline-none focus:border-purple-400" />
+                            </div>
+                        </div>
+
+                        <div class="relative">
+                            <i
+                                class="fa-regular fa-file-lines absolute left-5 top-1/2 -translate-y-1/2 text-purple-400 text-lg"></i>
+                            <input type="text" name="subject" placeholder="Subject"
+                                class="w-full bg-transparent border border-purple-500/30 rounded-2xl py-4 pl-14 pr-4 text-white outline-none focus:border-purple-400" />
+                        </div>
+
+                        <div class="relative">
+                            <i class="fa-regular fa-pen-to-square absolute left-5 top-5 text-purple-400 text-lg"></i>
+                            <textarea name="message" placeholder="Your Message"
+                                class="w-full h-52 resize-none bg-transparent border border-purple-500/30 rounded-2xl py-4 pl-14 pr-4 text-white outline-none focus:border-purple-400"></textarea>
+                        </div>
+
+                        <button type="button" onclick="sendToWhatsApp()"
+                            class="w-full py-4 rounded-2xl text-lg font-semibold bg-gradient-to-r from-purple-500 to-indigo-500 text-white transition duration-300 hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp mr-2"></i>
+                            Send Message on WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        const activeId = entry.target.id;
+
+                        navLinks.forEach((link) => {
+                            if (link.dataset.nav === activeId) {
+                                link.classList.add("text-purple-500");
+                            } else {
+                                link.classList.remove("text-purple-500");
+                            }
+                        });
+                    }
+                });
+            },
+            {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50% 0px"
+            }
+        );
+
+        sections.forEach((section) => observer.observe(section));
+
+        window.addEventListener("load", () => {
+            const intro = document.getElementById("introScreen");
+
+            setTimeout(() => {
+                intro.classList.add("intro-fade-out");
+            }, 2900);
+
+            setTimeout(() => {
+                intro.remove();
+            }, 3600);
+        });
+
+        function sendToWhatsApp() {
+    const name    = document.querySelector('input[name="name"]').value.trim();
+    const email   = document.querySelector('input[name="email"]').value.trim();
+    const subject = document.querySelector('input[name="subject"]').value.trim();
+    const message = document.querySelector('textarea[name="message"]').value.trim();
+
+    if (!name || !message) {
+        alert("Please enter your Name and Message!");
+        return;
+    }
+
+    const text = `Hello Rutvik !\n\nName: ${name}\nEmail: ${email}\nSubject: ${subject}\nMessage: ${message}`;
+    const url  = `https://wa.me/919527387761?text=${encodeURIComponent(text)}`;
+    window.open(url, '_blank');
+}
+    </script>
+</body>
+
+</html>
